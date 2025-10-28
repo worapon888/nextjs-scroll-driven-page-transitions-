@@ -1,5 +1,5 @@
 {
-  "name": "codegrid-nextjs-scroll-triggered-transitions",
+  "name": "codegrid-nextjs-scroll-driven-page-transitions",
   "version": "0.1.0",
   "private": true,
   "scripts": {
@@ -9,8 +9,12 @@
     "lint": "next lint"
   },
   "dependencies": {
+    "@gsap/react": "^2.1.2",
+    "@studio-freight/react-lenis": "^0.0.47",
+    "gsap": "^3.12.7",
+    "lenis": "^1.2.3",
+    "next": "15.2.3",
     "react": "^19.0.0",
-    "react-dom": "^19.0.0",
-    "next": "15.2.3"
+    "react-dom": "^19.0.0"
   }
 }
